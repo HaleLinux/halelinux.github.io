@@ -6,11 +6,11 @@ import "path"
 // the version, the button and the size on every page come from here. A newer Hale needs no change:
 // assets/version.js puts its number in the place of this one.
 var release = Release{
-	Version:  "0.2.5",
+	Version:  "1.0.0",
 	Stage:    "beta",
-	Download: "https://haledata.memocpp.com/hale-0.2.5.iso",
+	Download: "https://haledata.memocpp.com/hale-1.0.0.iso",
 	Size:     words{"2,01 GB", "2.01 GB"},
-	Sum:      "87c99f47cfbe3ad07777cb0f405857a2a7605b5e13bce941671d9910d447856e",
+	Sum:      "8c914f67a011a139076f4fad43fdf62d6c349748965f3b22a1008c7b0582a3ed",
 }
 
 // Release says what is out.

@@ -26,7 +26,7 @@ import (
 	"github.com/yuin/goldmark/util"
 )
 
-const source = "https://github.com/Hale-Linux/hale/blob/main/"
+const source = "https://github.com/HaleLinux/hale/blob/main/"
 
 // documents in the order of the menu: the file in the repository and the address on the site.
 var documents = []struct{ File, Slug string }{

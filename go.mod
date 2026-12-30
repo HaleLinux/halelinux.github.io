@@ -1,4 +1,4 @@
-module github.com/Hale-Linux/hale-linux.github.io
+module github.com/HaleLinux/halelinux.github.io
 
 go 1.27.4
 

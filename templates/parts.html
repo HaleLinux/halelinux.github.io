@@ -2,7 +2,7 @@
 <html lang="{{.Lang}}" data-look="cam">
 <head>
 <meta charset="utf-8">
-{{/* hale-linux.github.io leads here without https. GitHub cannot change that while Cloudflare's proxy stands before the site. */ -}}
+{{/* halelinux.github.io leads here without https. GitHub cannot change that while Cloudflare's proxy stands before the site. */ -}}
 <script>if(location.protocol=="http:"&&location.hostname=="hale.memocpp.com")location.replace("https"+location.href.slice(4))</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{{if .Title}}{{.Title}} · Hale{{else}}{{.T "Hale: söyle, bilgisayarın yapsın" "Hale: say it, and your computer does it"}}{{end}}</title>
@@ -28,7 +28,7 @@
 <span class="version">{{template "version" .}}</span>
 <nav aria-label="{{.T "Sayfalar" "Pages"}}">
 <a href="{{.Home}}docs/use/">{{.T "Belgeler" "Docs"}}</a>
-<a href="https://github.com/Hale-Linux">GitHub</a>
+<a href="https://github.com/HaleLinux">GitHub</a>
 {{if .Other}}<a class="tongue" lang="{{if eq .Lang "tr"}}en{{else}}tr{{end}}" href="{{.Other}}">{{.T "EN" "TR"}}</a>{{end}}
 </nav>
 </header>{{end}}

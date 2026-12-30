@@ -18,8 +18,8 @@
 <div class="wishes">{{range $i, $l := .Looks}}<button type="button" data-look="{{$l.ID}}" data-name="{{$.Say $l.Name}}" aria-pressed="{{if $i}}false{{else}}true{{end}}">{{$.Say $l.Ask}}</button>
 {{end}}</div>
 <figure>
-<img id="desk" src="/assets/looks/cam.webp" width="1600" height="900" fetchpriority="high" alt="{{.T "Hale’nin masaüstü, seçilen tasarımla: bir terminal, bir dosya penceresi ve bir metin düzenleyici" "The desktop of Hale in the chosen design: a terminal, a window with files and a text editor"}}">
-<figcaption><span id="desk-name" aria-live="polite">{{$.Say (index .Looks 0).Name}}</span> {{.T "Hale’nin hazır tasarımlarından biri, kendi ekran görüntüsüyle." "One of Hale’s ready designs, in a picture taken from Hale itself."}}</figcaption>
+<img id="desk" src="/assets/looks/tan.webp" width="1600" height="900" fetchpriority="high" alt="{{.T "Hale’nin masaüstü, seçilen tasarımla" "The desktop of Hale in the chosen design"}}">
+<figcaption><span id="desk-name" aria-live="polite">{{$.Say (index .Looks 0).Name}}</span> {{.T "Kurarken seçersin, sonra tek tıkla değiştirirsin. Resim Hale’nin kendi ekranından." "You choose while installing and change it later with one click. The picture was taken from Hale itself."}}</figcaption>
 </figure>
 </section>
 

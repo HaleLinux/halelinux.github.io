@@ -1,5 +1,8 @@
 /* The colours of the ready designs, from the repository "design" (designs/*.json). The page wears one of them. */
-:root,[data-look=cam]{color-scheme:dark;--ground:#0C2730;--text:#DDF4F5;--accent:#5CE0D8;--ring:#A5FFF2;--sky-1:#062A38;--sky-2:#1A9AA6;--sky-3:#07323F}
+:root,[data-look=tan]{color-scheme:dark;--ground:#1C1122;--text:#FBEFEA;--accent:#FFA98C;--ring:#FFB69A;--sky-1:#160C1C;--sky-2:#A8485A;--sky-3:#3B1830}
+[data-look=ada]{color-scheme:light;--ground:#EEF5F6;--text:#10272E;--accent:#B63F22;--ring:#B63F22;--sky-1:#CFEAF0;--sky-2:#FBF3E9;--sky-3:#E6F1F0}
+[data-look=pano]{color-scheme:light;--ground:#F3F7FA;--text:#14202C;--accent:#0A5BB8;--ring:#0A5BB8;--sky-1:#5FB0E8;--sky-2:#A9DAF2;--sky-3:#F6F3DF}
+[data-look=cam]{color-scheme:dark;--ground:#0C2730;--text:#DDF4F5;--accent:#5CE0D8;--ring:#A5FFF2;--sky-1:#062A38;--sky-2:#1A9AA6;--sky-3:#07323F}
 [data-look=gunbatimi]{color-scheme:dark;--ground:#2A1238;--text:#FFE8EE;--accent:#FF7E93;--ring:#FFD08A;--sky-1:#2B1150;--sky-2:#F0647A;--sky-3:#4A1540}
 [data-look=plak]{color-scheme:dark;--ground:#2B211B;--text:#F2DFBF;--accent:#F08A3C;--ring:#FFC15E;--sky-1:#3A1D12;--sky-2:#C65A22;--sky-3:#2A1710}
 [data-look=lavanta]{color-scheme:dark;--ground:#242138;--text:#E6E1F7;--accent:#CBA6F7;--ring:#F5C2E7;--sky-1:#2B2545;--sky-2:#9A7FC4;--sky-3:#3A2F5C}

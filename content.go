@@ -13,7 +13,7 @@ func (p page) Say(w words) template.HTML {
 	return template.HTML(strings.ReplaceAll(string(p.T(w.TR, w.EN)), "{home}", p.Home))
 }
 
-// A look is one of the ready designs of Hale. The page can wear it: its colours are in assets/looks.css,
+// A look is one of the desktops or ready designs of Hale. The page can wear it: its colours are in assets/looks.css,
 // its picture, a real one, in assets/looks/.
 type look struct {
 	ID        string
@@ -23,6 +23,9 @@ type look struct {
 func (page) Looks() []look { return looks }
 
 var looks = []look{
+	{"tan", words{"Tan", "Tan"}, words{"Hale’nin kendisini göster", "Show me Hale itself"}},
+	{"ada", words{"Ada", "Ada"}, words{"Mac’ten geliyorum", "I come from a Mac"}},
+	{"pano", words{"Pano", "Pano"}, words{"Windows’tan geliyorum", "I come from Windows"}},
 	{"cam", words{"Cam", "Glass"}, words{"Deniz gibi olsun, camlar saydam dursun", "Make it feel like the sea, with glass windows"}},
 	{"gunbatimi", words{"Gün batımı", "Sunset"}, words{"Gün batımı renkleri istiyorum", "I want the colours of a sunset"}},
 	{"plak", words{"Plak", "Record"}, words{"Eski bir plak kapağına benzesin", "Make it look like an old record sleeve"}},
@@ -90,6 +93,11 @@ var questions = []question{
 		words{"Ücretsiz mi?", "Is it free?"},
 		words{"Evet, Hale için para ödemezsin. Memo’yu da ücretsiz kullanabilirsin. İstersen ona kendi yapay zekâ hesabını bağlarsın; o zaman yalnızca o hizmetin ücretini ödersin.",
 			"Yes, you don’t pay for Hale. Memo can be used for free as well. If you prefer, you connect an AI account of your own, and then you pay only what that service charges."},
+	},
+	{
+		words{"Windows ya da Mac’ten geçince zorlanır mıyım?", "Will I find my way, coming from Windows or a Mac?"},
+		words{"Kurulumda üç masaüstünden birini seçersin. Pano’da Başlat düğmesi ve görev çubuğu, Ada’da üst çubuk ve altta uygulamalar var; Tan ise Hale’nin kendi masaüstü. Sonradan tek tıkla değiştirir, beğenmezsen eskisine dönersin. <a href=\"{home}docs/design/\">Ayrıntısı</a>",
+			"You choose one of three desktops while installing. Pano has a start button and a taskbar, Ada a bar at the top and apps at the bottom, and Tan is Hale’s own. Later you change it with one click, and go back if you don’t like it. <a href=\"{home}docs/design/\">The details</a>"},
 	},
 	{
 		words{"Beta ne demek?", "What does beta mean?"},
